@@ -10,7 +10,7 @@ describe('buildActivityCardsFromSeed', () => {
           participantId: 'agent-1',
           alias: 'codex4',
           kind: 'agent',
-          tool: 'Claude Code',
+          tool: 'Agent CLI',
           metadata: {
             terminalApp: 'Ghostty',
             terminalSessionID: 'session-1',
@@ -65,7 +65,7 @@ describe('buildActivityCardsFromSeed', () => {
       participantId: 'agent-1',
       actorLabel: '@codex4',
       projectLabel: 'HexDeck',
-      toolLabel: 'Claude Code',
+      toolLabel: 'Agent CLI',
       terminalLabel: 'Ghostty',
       actions: [
         { label: 'Yes', decisionMode: 'yes' },
@@ -92,7 +92,7 @@ describe('buildActivityCardsFromSeed', () => {
     ]);
     expect(questionCard.actorLabel).toBe('@codex4');
     expect(questionCard.projectLabel).toBe('HexDeck');
-    expect(questionCard.toolLabel).toBe('Claude Code');
+    expect(questionCard.toolLabel).toBe('Agent CLI');
     expect(questionCard.terminalLabel).toBe('Ghostty');
     expect(questionCard.jumpTarget?.participantId).toBe('agent-1');
     expect(cards[2]).toMatchObject({
@@ -216,7 +216,7 @@ describe('buildActivityCardsFromSeed', () => {
           participantId: 'agent-1',
           alias: 'codex4',
           kind: 'agent',
-          tool: 'Claude Code',
+          tool: 'Agent CLI',
           metadata: {
             terminalApp: 'Ghostty',
             terminalSessionID: 'session-1',
@@ -253,7 +253,7 @@ describe('buildActivityCardsFromSeed', () => {
       summary: 'Ship the result?',
       actorLabel: '@codex4',
       projectLabel: 'HexDeck',
-      toolLabel: 'Claude Code',
+      toolLabel: 'Agent CLI',
       terminalLabel: 'Ghostty',
     }));
   });
@@ -266,7 +266,7 @@ describe('buildActivityCardsFromSeed', () => {
           participantId: 'claude-1',
           alias: 'claude7',
           kind: 'agent',
-          tool: 'Claude Code',
+          tool: 'Agent CLI',
           metadata: { terminalApp: 'Ghostty', projectPath: '/workspace/hexdeck' },
           context: { projectName: 'HexDeck' },
         },
